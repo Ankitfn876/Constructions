@@ -1,0 +1,51 @@
+.container {
+  height: 100vh;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* Desktop Menu */
+.desktop-menu a {
+  font-weight: 500;
+  margin-left: 15px;
+}
+
+/* Active Link */
+.active {
+  border-bottom: 2px solid #fff;
+}
+
+/* Mobile */
+.mobile-icon {
+  display: none;
+}
+
+.mobile-menu {
+  width: 250px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none;
+  }
+
+  .mobile-icon {
+    display: block;
+  }
+}

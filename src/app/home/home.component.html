@@ -1,0 +1,204 @@
+<!-- HERO SECTION -->
+<section class="hero-split">
+
+  <div class="hero-left">
+    <h1>मजबूत निर्माण की शुरुआत यहाँ से</h1>
+    <p>
+      उच्च गुणवत्ता वाली बालू, गिट्टी, सरिया और सीमेंट – समय पर डिलीवरी और
+      भरोसे के साथ।
+    </p>
+
+    <div class="hero-buttons">
+      <button mat-raised-button color="primary">अभी ऑर्डर करें</button>
+      <button mat-stroked-button color="primary">हमसे संपर्क करें</button>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img src="assets/gitti.jpg" alt="Sand and Gitti">
+  </div>
+
+</section>
+
+
+<!-- PRODUCTS SECTION -->
+<section class="product-section">
+
+  <h2 class="section-title">हमारे प्रोडक्ट</h2>
+
+  <div class="product-grid">
+
+    <mat-card class="product-card" *ngFor="let item of products">
+
+      <div class="icon-box" [style.background]="item.color">
+        <mat-icon>{{item.icon}}</mat-icon>
+      </div>
+
+      <h3>{{item.title}}</h3>
+
+      <p>
+        {{item.desc}}
+      </p>
+
+      <button mat-stroked-button routerLink="/products" color="primary">
+        और जानें
+      </button>
+
+    </mat-card>
+
+  </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+
+  <div class="container">
+
+    <h2 class="section-title">हमें क्यों चुनें?</h2>
+    <p class="section-subtitle">
+      हम आपको बेहतरीन गुणवत्ता, तेज़ डिलीवरी और भरोसेमंद सेवा प्रदान करते हैं।
+    </p>
+
+    <div class="why-grid">
+
+      <div class="why-card">
+
+        <div class="icon-box">
+          <mat-icon>verified</mat-icon>
+        </div>
+
+        <h3>उच्च गुणवत्ता</h3>
+
+        <p>
+          हम केवल प्रमाणित और भरोसेमंद निर्माण सामग्री उपलब्ध कराते हैं
+          जिससे आपके प्रोजेक्ट की मजबूती सुनिश्चित होती है।
+        </p>
+
+      </div>
+
+      <div class="why-card">
+
+        <div class="icon-box">
+          <mat-icon>local_shipping</mat-icon>
+        </div>
+
+        <h3>तेज़ डिलीवरी</h3>
+
+        <p>
+          समय पर और सुरक्षित डिलीवरी की गारंटी ताकि आपका निर्माण कार्य
+          बिना किसी रुकावट के चलता रहे।
+        </p>
+
+      </div>
+
+      <div class="why-card">
+
+        <div class="icon-box">
+          <mat-icon>support_agent</mat-icon>
+        </div>
+
+        <h3>24/7 सहायता</h3>
+
+        <p>
+          हमारी विशेषज्ञ टीम हमेशा आपकी सहायता के लिए तैयार है और
+          आपके हर सवाल का समाधान करती है।
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats">
+  <div class="stat-box">
+    <h2>5000+</h2>
+    <p>संतुष्ट ग्राहक</p>
+  </div>
+  <div class="stat-box">
+    <h2>10000+</h2>
+    <p>प्रोजेक्ट सप्लाई</p>
+  </div>
+  <div class="stat-box">
+    <h2>10+</h2>
+    <p>साल का अनुभव</p>
+  </div>
+</section>
+<!-- ================= REVIEW SECTION ================= -->
+<!-- ================= REVIEW CAROUSEL SECTION ================= -->
+<section class="review-section">
+  <h2 class="section-title">हमारे संतुष्ट ग्राहक</h2>
+
+  <div class="carousel-container">
+    <div
+      class="carousel-track"
+      [style.transform]="'translateX(-' + currentIndex * 100 + '%)'"
+    >
+      <mat-card class="review-card" *ngFor="let review of reviews">
+        <mat-icon class="review-icon">format_quote</mat-icon>
+
+        <p class="review-text">
+          "{{ review.message }}"
+        </p>
+
+        <h3 class="review-name">{{ review.name }}</h3>
+
+        <div class="stars">
+          <mat-icon *ngFor="let star of review.stars">star</mat-icon>
+        </div>
+      </mat-card>
+    </div>
+  </div>
+
+  <!-- Dots -->
+  <div class="dots">
+    <span
+      *ngFor="let review of reviews; let i = index"
+      [class.active]="i === currentIndex"
+      (click)="goToSlide(i)"
+    ></span>
+  </div>
+</section>
+
+
+<!-- CTA SECTION -->
+<section class="cta">
+
+  <div class="cta-container">
+
+    <h2>आज ही अपने निर्माण कार्य की शुरुआत करें</h2>
+
+    <p class="cta-subtitle">
+      उच्च गुणवत्ता वाली निर्माण सामग्री के लिए अभी संपर्क करें
+    </p>
+
+    <div class="contact-info">
+
+      <div class="contact-item">
+        <mat-icon>call</mat-icon>
+        <span>+91 9876543210</span>
+      </div>
+
+      <div class="contact-item">
+        <mat-icon>location_on</mat-icon>
+        <span>भोपाल, मध्यप्रदेश, भारत</span>
+      </div>
+
+    </div>
+
+    <button mat-raised-button color="accent">
+      संपर्क करें
+    </button>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Construction Materials | सभी अधिकार सुरक्षित</p>
+</footer>
