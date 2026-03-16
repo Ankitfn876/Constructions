@@ -14,7 +14,7 @@ import { MatDividerModule } from '@angular/material/divider';
     MatButtonModule,
     MatIconModule,
     MatGridListModule,
-    MatDividerModule,RouterOutlet,RouterLink,],
+    MatDividerModule,RouterLink],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css'
 })
